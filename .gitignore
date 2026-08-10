@@ -1,0 +1,15 @@
+# Python
+*.pyc
+__pycache__/
+
+# Flask database file
+backend/app.db
+
+# Virtual environment
+backend/.venv/
+
+# Environment variables
+*.env
+
+# Migrations state
+backend/migrations/versions/*.pyc
